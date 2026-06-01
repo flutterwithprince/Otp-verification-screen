@@ -1,0 +1,38 @@
+name: otp_verification_app
+description: Premium OTP Verification UI with modern fintech design.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Animation & visual effects
+  confetti: ^0.7.0
+  # Lottie animations (optional, using custom painter instead)
+  # State management
+  provider: ^6.1.1
+  # Haptic feedback
+  flutter_animate: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # fonts:
+  #   - family: Sora
+  #     fonts:
+  #       - asset: assets/fonts/Sora-Regular.ttf
+  #       - asset: assets/fonts/Sora-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Sora-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Sora-Bold.ttf
+  #         weight: 700
+  # assets:
+  #   - assets/fonts/
